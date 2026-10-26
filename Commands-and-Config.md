@@ -7,7 +7,7 @@ All commands except `debug` need permission level 2.
 | `/pathways set <players> <amount>`            |Set Focal Shards                                  |
 | `/pathways reset <players>`                   |Wipe a player's ring, tasks and bounties          |
 | `/pathways bounties <players>`                |Deal fresh bounties                               |
-| `/pathways difficulty [easy|normal|hard]` |Show or change this world's difficulty preset   |
+| `/pathways difficulty [easy\|normal\|hard]` |Show or change this world's difficulty preset   |
 | `/pathways rebuild`                           |Rewrite the ProgressiveStages files from the tree |
 | `/pathways debug [node]`                      |Show in chat what Pathways and ProgressiveStages see for you (and one node). Anyone may use it |
 
