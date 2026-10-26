@@ -1,4 +1,4 @@
-There are three sources, and no others.
+There are three sources:
 
 ### Tasks
 
