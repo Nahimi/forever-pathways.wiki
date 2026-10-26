@@ -1,0 +1,17 @@
+**Forever Pathways**
+
+*   [Home](Home)
+*   [The Beginning](The-Beginning)
+*   [The Ring](The-Ring)
+*   [Sixteen Ages](Sixteen-Ages)
+*   [Earning Focal Shards](Earning-Focal-Shards)
+*   [Staying Alive](Staying-Alive)
+*   [What is locked, and what is not](What-Is-Locked)
+*   [The Forever Grimoire](The-Forever-Grimoire)
+*   [Supported Mods](Supported-Mods)
+*   [Installing](Installing)
+*   [Commands and config](Commands-and-Config)
+*   [Questions](Questions)
+*   [Reporting a Problem](Reporting-a-Problem)
+*   [Building from Source](Building-from-Source)
+*   [Credits and Licence](Credits-and-Licence)

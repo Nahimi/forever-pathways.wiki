@@ -1,0 +1,3 @@
+The ring has up to sixteen levels, from the Core (ring 0) to the **Eye Ring** (ring 15). Rings are grouped into ages, and Seals must be broken to unlock an age. Seals require a Pathway level (number of owned nodes) and for the player to complete that Seal's task.
+
+Early rings are cheap and relatively quick to unlock. The middle of the tree is where players would begin to diversify and choose their role. Some players might choose to focus on the Technician pathway and build machines and contraptions whereas other players might choose the Magician pathway, for alchemy, spells or enchanting. A player can buy most of the entire ring if they wanted to, but this mod rewards team play!
