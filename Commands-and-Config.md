@@ -11,7 +11,18 @@ All commands except `debug` need permission level 2.
 | `/pathways rebuild`                           |Rewrite the ProgressiveStages files from the tree |
 | `/pathways debug [node]`                      |Show in chat what Pathways and ProgressiveStages see for you (and one node). Anyone may use it |
 
-Each player's on-screen notices (progress popups, completion banner, sound) are saved in `config/foreverpathways-client.toml`. The whole tree is `src/main/resources/data/foreverpathways/tree.json`.
+Each player's on-screen notices (progress popups, completion banner, sound) are saved in `config/foreverpathways-client.toml`.
+
+## Changing the tree
+
+The whole tree is one file, `data/foreverpathways/tree.json`, and it is loaded as datapack data. To change it for your world or server, without touching the mod's jar, put your own copy at the same path in a datapack or in KubeJS:
+
+*   a datapack: `datapacks/<your pack>/data/foreverpathways/tree.json` in the world folder;
+*   KubeJS: `kubejs/data/foreverpathways/tree.json`.
+
+Your copy replaces the mod's own. The server sends the tree it uses to every player, so clients need nothing extra. `/reload` picks up a change; restart the world afterwards for the item locks to follow, because ProgressiveStages reads its stage files as the world starts. `/pathways debug` shows where the tree in use came from.
+
+A broken file is logged and ignored, and the tree that was in use is kept.
 
 ## Difficulty
 
