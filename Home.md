@@ -28,5 +28,4 @@ This mod was **NEVER** intended for vanilla Minecraft on its own. While developi
 *   [Commands and config](Commands-and-Config)
 *   [Questions](Questions)
 *   [Reporting a Problem](Reporting-a-Problem)
-*   [Building from Source](Building-from-Source)
 *   [Credits and Licence](Credits-and-Licence)
