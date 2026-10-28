@@ -6,9 +6,24 @@ Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill
 
 ### Bounties
 
-Each player holds 2 personal bounties at a time: small timed jobs that pay a few shards. Finish one and a new one arrives 2 minutes later, or at dawn if that is sooner. Once a day you can right-click a bounty on the Tasks tab to give it up and get another the same way.
+Each player holds 2 personal bounties at a time: small timed jobs that pay a few shards. Finish one and a new one arrives 3 minutes later, or at dawn if that is sooner. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
 
 Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5.
+
+### Deliveries
+
+About one bounty in four is a delivery: hand in a number of one item you can craft, such as 32 Iron Ingots or 2 Bookshelves. Carry the full amount and press **Deliver** on the bounty; it takes all of it at once. Only plain items count, not damaged, renamed or enchanted ones. You get at most one delivery a day, and once you deliver it, that slot stays empty until dawn.
+
+The item is always one you can make with what you have unlocked, and the amount follows what it costs to make, with rare materials such as diamonds, ender pearls and ancient debris counted as worth more. Higher tiers ask for rarer things:
+
+| Tier | Example | Shards |
+|---|---|---|
+| I | 64 Oak Planks, 32 Stone Bricks, 11 Bread | 1 |
+| II | 32 Iron Ingots, 3 Iron Pickaxes, 28 Lanterns | 2 |
+| III | 32 Gold Ingots, 64 Rails, 6 Compasses | 2 |
+| IV | 2 Bookshelves, 7 Hoppers, 1 Diamond Pickaxe | 3 |
+| V | 11 Eyes of Ender, 32 Purpur Blocks, 1 Netherite Ingot | 4 |
+| VI (rare) | 1 Netherite Pickaxe | 5 |
 
 ### Staying alive
 
