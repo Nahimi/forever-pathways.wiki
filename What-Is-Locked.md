@@ -10,7 +10,7 @@ Almost every item is locked behind a node. This page says exactly what a lock do
 ## What a lock leaves alone
 
 *   Ordinary blocks (dirt, stone, wood, glass and so on) break and place freely as part of the core node.
-*   **Doors, gates, buttons, levers and trapdoors** always work as well, as part of the core.
+*   **Everyday things lock only their recipe.** Anyone can place, use, pick up and break them, whatever they own; the node only buys the recipe. That covers beds, doors, trapdoors, fence gates, buttons, pressure plates, levers, bells, ladders, signs, stoves, the furnace and smoker, campfires, the crafting table, chests and barrels, torches and lanterns, flower pots, item frames, paintings, armour stands, composters and cauldrons, from every mod. A server can change the list in `craftOnlyItems` in `tree.json`.
 *   **Decoration and furniture** lock only the recipe! Anyone can place, use and break what a decoration node holds; the node only buys the recipe. So a locked chair can still be used by someone without the node for that chair.
 *   Nodes are never taken away. Dying NEVER regresses or removes unlocked nodes. 
 
