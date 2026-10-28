@@ -14,6 +14,8 @@ Almost every item is locked behind a node. This page says exactly what a lock do
 *   **Decoration and furniture** lock only the recipe! Anyone can place, use and break what a decoration node holds; the node only buys the recipe. So a locked chair can still be used by someone without the node for that chair.
 *   Nodes are never taken away. Dying NEVER regresses or removes unlocked nodes. 
 
+In a node's **Unlocks** list on the ring, recipe-only items have a **gold** frame and corner tab, and items the node only lets you use (crafting them is unlocked elsewhere) have a **blue** one. Hover over either to see which it is.
+
 ## Mods the tree does not know
 
 If you run a mod this tree does not know, its items fall under the **Curiosities** node in the middle of the tree rather than staying locked forever.
