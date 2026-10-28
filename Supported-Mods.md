@@ -2,9 +2,9 @@ Every supported mod is optional. Where its items exist, they are placed in the t
 
 | Area                          |Mods                                                                                                 |
 | ----------------------------- |---------------------------------------------------------------------------------------------------- |
-| Technology                    |• Create<br>• Create Aeronautics<br>• Power Grid<br>• Simple Radio                                   |
+| Technology                    |• Create<br>• Create Aeronautics<br>• Power Grid<br>• Simple Radio<br>• Tom's Simple Storage                                   |
 | Magic                         |• Iron's Spellbooks<br>• Waystones<br>• Hazen N Stuff                                                                   |
-| Building and decoration       |• Supplementaries<br>• Handcrafted<br>• Advanced Chimneys<br>• Terrain Slabs<br>• Dynamic Trees      |
+| Building and decoration       |• Supplementaries<br>• Handcrafted<br>• Advanced Chimneys<br>• Terrain Slabs<br>• Dynamic Trees<br>• Biomes O' Plenty<br>• Oh The Biomes We've Gone      |
 | Food and animals              |• Farmer's Delight<br>• Butchery<br>• Hearth and Harvest                                                                     |
 | Survival                      |• Tough Beginnings<br>• Nether Remastered<br>• Legendary Survival Overhaul<br>• Hardcore Torches<br>• Sleep Tight<br>• Icy's Better Horses |
 | Post, exploration and storage |• Envelope<br>• Chalk<br>• Backpacked<br>• Vaskar's Remains                                                                |
