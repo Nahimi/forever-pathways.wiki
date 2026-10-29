@@ -6,13 +6,13 @@ Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill
 
 ### Bounties
 
-Each player holds 2 personal bounties at a time: small timed jobs that pay a few shards. Finish one and a new one arrives 3 minutes later, or at dawn if that is sooner. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
+Each player holds 3 personal bounties at a time: small timed jobs that pay a few shards. The third is always a delivery. Finish one and a new one arrives 3 minutes later, or at dawn if that is sooner. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
 
 Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5.
 
 ### Deliveries
 
-About one bounty in four is a delivery: hand in a number of one item you can craft, such as 32 Iron Ingots or 2 Bookshelves. Carry the full amount and press **Deliver** on the bounty; it takes all of it at once. Only plain items count, not damaged, renamed or enchanted ones. You get at most one delivery a day, and once you deliver it, that slot stays empty until dawn.
+The third bounty is always a delivery: hand in a number of one item you can craft, such as 32 Iron Ingots or 2 Bookshelves. Carry the full amount and press **Deliver** on the bounty; it takes all of it at once. Only plain items count, not damaged, renamed or enchanted ones. Once you deliver it, or it runs out, that slot stays empty until dawn. Give it up and a new delivery arrives straight away.
 
 The item is always one you can make with what you have unlocked, and the amount follows what it costs to make, with rare materials such as diamonds, ender pearls and ancient debris counted as worth more. Higher tiers ask for rarer things:
 

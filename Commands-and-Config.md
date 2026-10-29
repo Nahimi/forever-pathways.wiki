@@ -26,13 +26,13 @@ A broken file is logged and ignored, and the tree that was in use is kept.
 
 ## Difficulty
 
-Each world has a difficulty preset: **Easy**, **Normal** or **Hard**. It sets how many shards a player starts with, whether dying costs task progress, how long the death freeze lasts, and what every node costs.
+Each world has a difficulty preset: **Easy**, **Normal** or **Hard**. It sets how many shards a player starts with, whether dying costs task progress, and what every node costs.
 
-| Difficulty | Starting shards | Progress lost on death | Freeze | Node costs |
-| ---------- | --------------- | ---------------------- | ------ | ---------- |
-| Easy       | 5               | None                   | 3 minutes  | 25% cheaper |
-| Normal     | 3               | A quarter              | 5 minutes  | 5% cheaper  |
-| Hard       | 2               | A quarter              | 10 minutes | Full cost   |
+| Difficulty | Starting shards | Progress lost on death | Node costs |
+| ---------- | --------------- | ---------------------- | ---------- |
+| Easy       | 5               | None                   | 25% cheaper |
+| Normal     | 3               | A quarter              | 5% cheaper  |
+| Hard       | 2               | A quarter              | Full cost   |
 
 The first time a world starts, it picks its own preset from the world's difficulty and keeps it in its save:
 
