@@ -9,7 +9,7 @@ Every supported mod is optional. Where its items exist, they are placed in the t
 | Survival                      |• Tough Beginnings<br>• Shield Expansion<br>• Nether Remastered<br>• Legendary Survival Overhaul<br>• Hardcore Torches<br>• Sleep Tight<br>• Icy's Better Horses<br>• Quality Equipment |
 | Post, exploration and storage |• Envelope<br>• Chalk<br>• Backpacked<br>• Vaskar's Remains<br>• Map Atlases                                                                |
 | Villages                      |• Thief                                                                                              |
-| Bosses                        |• The Beyond<br>• Bosses' Rise<br>• End Remastered<br>• Mutant Monsters<br>• L_Ender's Cataclysm (a node for each boss)<br>• Born in Chaos<br>• Legionary<br>• Vaskar's Bestiary                                              |
+| Bosses                        |• The Beyond<br>• Cult of Azazel<br>• Bosses' Rise<br>• End Remastered<br>• Mutant Monsters<br>• L_Ender's Cataclysm (a node for each boss)<br>• Born in Chaos<br>• Legionary<br>• Vaskar's Bestiary                                              |
 | Guide                         |• Patchouli<br>• Legendary Tabs                                                                      |
 
 The full list is in [`neoforge.mods.toml`](https://github.com/Nahimi/forever-pathways/blob/main/src/main/templates/META-INF/neoforge.mods.toml). If you run a mod this tree does not know, its items fall under the **Curiosities** node in the middle of the tree rather than staying locked forever.
