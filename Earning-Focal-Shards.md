@@ -12,7 +12,7 @@ Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the
 
 ### Deliveries
 
-The third bounty is always a delivery: hand in a number of one item you can craft, such as 32 Iron Ingots or 2 Bookshelves. Carry the full amount and press **Deliver** on the bounty; it takes all of it at once. Only plain items count, not damaged, renamed or enchanted ones. Once you deliver it, or it runs out, that slot stays empty until dawn. Give it up and a new delivery arrives straight away.
+The third bounty is always a delivery: hand in a number of one item you can craft, such as 32 Iron Ingots or 2 Bookshelves. Carry the full amount and press **Deliver** on the bounty; it takes all of it at once. Only plain items count, not damaged, renamed or enchanted ones. Wooden things take any wood: a delivery of 64 Wooden Trapdoors counts oak, spruce, jungle or any mixture of them. Wood blocks (the six-sided bark blocks) are never asked for. Once you deliver it, or it runs out, that slot stays empty until dawn. Give it up and a new delivery arrives straight away.
 
 The item is always one you can make with what you have unlocked, and the amount follows what it costs to make, with rare materials such as diamonds, ender pearls and ancient debris counted as worth more. Higher tiers ask for rarer things:
 
