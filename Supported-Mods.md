@@ -6,7 +6,7 @@ Every supported mod is optional. Where its items exist, they are placed in the t
 | Magic                         |• Iron's Spellbooks<br>• Waystones<br>• Hazen N Stuff                                                                   |
 | Building and decoration       |• Supplementaries<br>• Quark<br>• Design n Decor<br>• No Man's Land<br>• Handcrafted<br>• Advanced Chimneys<br>• Terrain Slabs<br>• Dynamic Trees (and its addons, such as Dynamic Trees BWG)<br>• Biomes O' Plenty<br>• Oh The Biomes We've Gone      |
 | Food and animals              |• Farmer's Delight<br>• Veggies Delight<br>• Create Ratatouille<br>• Create Central Kitchen<br>• Nirvana<br>• Redomesticate<br>• Butchery<br>• Hearth and Harvest                                                                     |
-| Survival                      |• Tough Beginnings<br>• Nether Remastered<br>• Legendary Survival Overhaul<br>• Hardcore Torches<br>• Sleep Tight<br>• Icy's Better Horses<br>• Quality Equipment |
+| Survival                      |• Tough Beginnings<br>• Shield Expansion<br>• Nether Remastered<br>• Legendary Survival Overhaul<br>• Hardcore Torches<br>• Sleep Tight<br>• Icy's Better Horses<br>• Quality Equipment |
 | Post, exploration and storage |• Envelope<br>• Chalk<br>• Backpacked<br>• Vaskar's Remains<br>• Map Atlases                                                                |
 | Villages                      |• Thief                                                                                              |
 | Bosses                        |• The Beyond<br>• Bosses' Rise<br>• End Remastered<br>• Mutant Monsters<br>• L_Ender's Cataclysm (a node for each boss)<br>• Born in Chaos<br>• Legionary<br>• Vaskar's Bestiary                                              |
