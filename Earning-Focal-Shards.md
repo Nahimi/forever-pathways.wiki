@@ -2,13 +2,13 @@ There are four sources:
 
 ### Tasks
 
-Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill 40 skeletons, breed 150 animals. A task only starts counting once its node is reachable. Finishing it pays its shards ONCE and lets you buy the node.
+Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill 20 skeletons, breed 150 animals. A task only starts counting once its node is reachable. Finishing it pays its shards ONCE and lets you buy the node.
 
 ### Bounties
 
 Each player holds 3 personal bounties at a time: small timed jobs that pay a few shards. The third is always a delivery. Finish one and a new one arrives 3 minutes later, or at dawn if that is sooner. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
 
-Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5.
+Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5. Finish three bounties in one in-game day, deliveries included, and you get **3 more shards**, once a day.
 
 ### Deliveries
 
@@ -29,6 +29,12 @@ The item is always one you can make with what you have unlocked, and the amount 
 ### Staying alive
 
 Every full Minecraft day (20 minutes) you live without dying pays 1 Focal Shard, and every seventh day in a row pays 2 more. Dying starts the count again.
+
+### Sharing and giving
+
+Within 30 blocks of another player who owns a node you have not unlocked, that node gets easier: its task asks for a quarter less and it costs a fifth fewer shards, rounded down. Seals count too. A shared node glows green on the ring while they are near.
+
+You can also hand shards to a player within 30 blocks: press the shard button beside your count on the ring, choose them and an amount, and confirm. Gifts cannot be undone.
 
 ### Discoveries
 
