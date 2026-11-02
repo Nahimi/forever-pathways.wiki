@@ -6,7 +6,7 @@ Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill
 
 ### Bounties
 
-Each player holds 3 personal bounties at a time: small timed jobs that pay a few shards. The third is always a delivery. Finish one and a new one arrives 3 minutes later, or at dawn if that is sooner. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
+Each player holds 3 personal bounties at a time: small timed jobs that pay a few shards. The third is always a delivery. Finish one and its slot stays empty until the next dawn, so you can clear all three in a day. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
 
 Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5. Finish three bounties in one in-game day, deliveries included, and you get **3 more shards**, once a day.
 
@@ -40,4 +40,4 @@ You can also hand shards to a player within 30 blocks: press the shard button be
 
 A handful of vanilla advancements pay a one-off reward.
 
-While you play, a small popup shows each step of progress on a task, and on a bounty when it starts, at half way and at three quarters, and a banner and a sound announce a completion. Each player can switch these off at the bottom of the Tasks tab.
+While you play, a small popup shows progress on a task or bounty three times: when it starts, at half way, and near the end (80% for a task, 75% for a bounty), and a banner and a sound announce a completion. Each player can switch these off at the bottom of the Tasks tab.
