@@ -40,4 +40,4 @@ You can also hand shards to a player within 30 blocks: press the shard button be
 
 A handful of vanilla advancements pay a one-off reward.
 
-While you play, a small popup shows each step of progress on a task or bounty, and a banner and a sound announce a completion. Each player can switch these off at the bottom of the Tasks tab.
+While you play, a small popup shows each step of progress on a task, and on a bounty when it starts, at half way and at three quarters, and a banner and a sound announce a completion. Each player can switch these off at the bottom of the Tasks tab.
