@@ -8,7 +8,7 @@ Most nodes carry a one-off task: smelt 48 copper ingots, walk 6,000 blocks, kill
 
 Each player holds 3 personal bounties at a time: small timed jobs that pay a few shards. The third is always a delivery. Finish one and its slot stays empty until the next dawn, so you can clear all three in a day. Once a day you can hold right-click on a bounty in the Tasks tab to give it up; a new one arrives straight away.
 
-Bounties grow harder as you unlock more of the tree. Most pay 1 to 4 shards; the rare tier VI bounties pay 5. Finish three bounties in one in-game day, deliveries included, and you get **3 more shards**, once a day.
+Bounties grow harder as you unlock more of the tree. They pay 1 to 5 shards depending on how hard they are. Finish three bounties in one in-game day, deliveries included, and you get **3 more shards**, once a day.
 
 ### Deliveries
 
