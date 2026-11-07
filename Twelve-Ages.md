@@ -1,3 +1,0 @@
-The ring has twelve ages over sixteen rings around the Core (ring 0), out to the **Eye Ring** (ring 16). An age can span several rings: the Iron Age covers rings 3 to 5. Each age after the Stone Age sits behind its own Seal. Seals require a Pathway level (number of owned nodes) and for the player to complete that Seal's task.
-
-Early rings are cheap and relatively quick to unlock. The middle of the tree is where players would begin to diversify and choose their role. Some players might choose to focus on the Technician pathway and build machines and contraptions whereas other players might choose the Magician pathway, for alchemy, spells or enchanting. A player can buy most of the entire ring if they wanted to, but this mod rewards team play!

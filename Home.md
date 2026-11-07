@@ -18,7 +18,7 @@ This mod was **NEVER** intended for vanilla Minecraft on its own. While developi
 
 *   [The Beginning](The-Beginning)
 *   [The Ring](The-Ring)
-*   [Twelve Ages](Twelve-Ages)
+*   [Seven Ages](Seven-Ages)
 *   [Earning Focal Shards](Earning-Focal-Shards)
 *   [Staying Alive](Staying-Alive)
 *   [What is locked, and what is not](What-Is-Locked)
